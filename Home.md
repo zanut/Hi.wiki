@@ -625,6 +625,10 @@ setup.kibana:
   -E setup.kibana.host=localhost:5601
 ```
 
+```jsx
+./filebeat -e -c filebeat.yml -d "publish"
+```
+
 # Logstash config
 
 make .conf file 
@@ -653,6 +657,10 @@ output {
         hosts => [ "localhost:9200" ]
     }
 }
+```
+
+```jsx
+# bin/logstash -f {filename.conf} --config.reload.automatic
 ```
 
 # Kafka for ELS
